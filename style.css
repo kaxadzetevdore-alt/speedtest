@@ -1,0 +1,110 @@
+body{
+    margin: 0;
+    background-color: hsl(0, 0%, 7%);
+}
+.container{
+   margin-top: 20px;
+   margin-left: 50px;
+   margin-right: 50px;
+   user-select: none;
+}
+.tryagain{
+    margin-left: 45%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 10px;
+}
+/*------------------------------------head------------------------------------------------*/
+.head{
+    display: flex;
+    justify-content: space-between;
+}
+.head2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.head2 img{
+    height: 25px;
+    width: 20px;
+}
+.head2 p{
+    color: white;
+}
+.head2 span{
+    color: hsl(240, 1%, 59%);
+}
+/*------------------------------------------------------------------------------------*/
+/*--------------------------------------menu----------------------------------------------*/
+.mainmenu{
+    margin-left: 150px;
+    margin-right: 150px;
+    display: flex;
+    justify-content: space-between;
+}
+button{
+    background: none;
+    color: white;
+    border: 1px solid white;
+    padding: 6px 8px;
+    border-radius: 5px;
+}
+.mainmenu button:hover{
+    color: hsl(214, 100%, 55%);
+    border-color: hsl(214, 100%, 55%);
+    transition: 0.5s;
+    cursor: pointer;
+}
+.menu1{
+    display: flex;
+    gap: 30px;
+}
+.menu1 span{
+    color: hsl(240, 1%, 59%);
+}
+.menu1 .m11{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.menu1 #k1{
+    color: hsl(0, 0%, 100%);
+}
+.menu1 #k2{
+    color: hsl(354, 63%, 57%);
+}
+.menu1 #k3{
+    color: hsl(49, 85%, 70%);
+}
+.menu2{
+    display: flex;
+    gap: 30px;
+}
+.menu2 span{
+    color: hsl(240, 1%, 59%);
+}
+/*------------------------------------------------------------------------------------*/
+/*-------------------------------------text-----------------------------------------------*/
+.text{
+    margin-left: 350px;
+}
+.text span{
+    color: hsl(140, 63%, 57%);
+}
+.text p{
+    font-weight: 500;
+    font-size: 30px;
+    color: hsl(240, 1%, 59%);
+}
+u{
+    color: hsl(354, 63%, 57%);
+}
+/*------------------------------------------------------------------------------------*/
+hr{
+    margin-left: 150px;
+    margin-right: 150px;
+    color: hsl(240, 1%, 59%);
+}
